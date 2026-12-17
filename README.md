@@ -1,4 +1,4 @@
-# prd-manufactura-es
+# prd.manufactura.es
 
 Plantilla de **PRD liviano para manufactura** en español, con un ejemplo completo resuelto. Cubre problema, planta o proceso afectado, usuarios (operarios, supervisión, calidad), métricas de producción (scrap, OEE, tiempos) y riesgos.
 
