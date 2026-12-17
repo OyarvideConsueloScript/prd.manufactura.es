@@ -15,8 +15,8 @@ Por [Consuelo Oyarvide Durán](https://linkedin.com/in/oyarvideconsuelo) · Prod
 3. Pasá el [checklist de PRD](https://github.com/OyarvideConsueloScript/checklists-producto-es/blob/main/prd.md) antes de compartir.
 
 ## Relacionados
-- [checklists-producto-es](https://github.com/OyarvideConsueloScript/checklists-producto-es): checklists de entregables.
-- [descubrimiento-ux-planta-es](https://github.com/OyarvideConsueloScript/descubrimiento-ux-planta-es): entrevistas y mapas para llegar a un PRD con evidencia.
+- [checklist.entregables.pm.es](https://github.com/OyarvideConsueloScript/checklist.entregables.pm.es): checklists de entregables.
+- [ux.discovery.manufactura.es](https://github.com/OyarvideConsueloScript/ux.discovery.manufactura.es): entrevistas y mapas para llegar a un PRD con evidencia.
 
 ## Aviso
 La empresa, las personas y los números del ejemplo son inventados y con fin didáctico.
